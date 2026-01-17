@@ -1,0 +1,10 @@
+body { background: #f8f9fa; font-family: 'Segoe UI', Arial, sans-serif; }
+h1, h2 { color: #2c3e50; }
+.card { box-shadow: 0 2px 8px rgba(44,62,80,0.08); }
+.btn-primary, .btn-success { background: #27ae60; border: none; }
+.btn-primary:hover, .btn-success:hover { background: #219150; }
+.table-striped>tbody>tr:nth-of-type(odd) { background-color: #eafaf1; }
+@media (max-width: 600px) {
+  h2 { font-size: 1.3rem; }
+  .card-text.display-6 { font-size: 1.5rem; }
+}
