@@ -38,7 +38,6 @@ Alke Wallet es una aplicación web simple de billetera digital desarrollada como
    - Contraseña: `1234`
 
 ## Enlace al repositorio
-[github.com/danielantonio-driod/alkeWallet](github.com/danielantonio-droid/alkeWallet)
-
+https://github.com/danielantonio-driod/alkeWallet
 ---
 Proyecto educativo para prácticas de Front-end.
